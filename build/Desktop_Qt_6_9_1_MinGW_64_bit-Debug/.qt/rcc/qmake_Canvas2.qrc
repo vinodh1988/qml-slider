@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Canvas2">
+    <file alias="qmldir">D:/qml/Canvas2/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Canvas2/qmldir</file>
+  </qresource>
+</RCC>
+

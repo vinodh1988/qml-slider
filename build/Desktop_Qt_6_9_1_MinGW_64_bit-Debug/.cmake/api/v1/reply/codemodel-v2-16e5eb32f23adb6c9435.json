@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-7cf08c4ba6939c2de239.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Canvas2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-52a825461076817c1e84.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-fcc81fff98eb7191d175.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-363f942420f3748af887.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-e9916959f11bf979c453.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-a24f96f7445f162fe39c.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2-Debug-09ee5d0ae83894e7534b.json",
+					"name" : "appCanvas2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_autogen-Debug-b54297a1b1bdb903761a.json",
+					"name" : "appCanvas2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_autogen_timestamp_deps-Debug-cd79400a4e1252125d05.json",
+					"name" : "appCanvas2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_copy_qml-Debug-3981642882e61d275737.json",
+					"name" : "appCanvas2_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_copy_res-Debug-32c1a777b3f28232be6a.json",
+					"name" : "appCanvas2_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_qmlimportscan-Debug-fff2625f2eab93caff82.json",
+					"name" : "appCanvas2_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_qmllint-Debug-7a80fd57ed6b9800c4a4.json",
+					"name" : "appCanvas2_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_qmllint_json-Debug-8800ebd6fe687ea8d618.json",
+					"name" : "appCanvas2_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_qmllint_module-Debug-e99cf2121ad589a6c277.json",
+					"name" : "appCanvas2_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCanvas2_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCanvas2_qmltyperegistration-Debug-cf2ba8be40937dc57caf.json",
+					"name" : "appCanvas2_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appCanvas2_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appCanvas2_aotstats_target-Debug-6e0c4008ba5e53da6a95.json",
+					"name" : "module_appCanvas2_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qml/Canvas2/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/qml/Canvas2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

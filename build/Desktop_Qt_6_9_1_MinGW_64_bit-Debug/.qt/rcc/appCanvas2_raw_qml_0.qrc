@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Canvas2/">
+    <file alias="Main.qml">D:/qml/Canvas2/Main.qml</file>
+  </qresource>
+</RCC>
+

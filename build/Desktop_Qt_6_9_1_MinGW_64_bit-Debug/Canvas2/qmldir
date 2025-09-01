@@ -1,0 +1,5 @@
+module Canvas2
+typeinfo appCanvas2.qmltypes
+prefer :/qt/qml/Canvas2/
+Main 1.0 Main.qml
+
